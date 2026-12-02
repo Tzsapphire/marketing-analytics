@@ -2,6 +2,16 @@
 target/
 dbt_packages/
 logs/
+
+.env
+profile.yml
+.user.yml
+*.yml
+*Zone.Identifier
+*.txt
+
+--personal files
+things-added.txt
 _text.docx
 config.txt 
 dates_formats.docx 
